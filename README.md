@@ -4,7 +4,7 @@
 
 <br/><br/>
 
-<a href="https://www.linkedin.com/in/dimas-bratakusumah-1b480936a/">
+<a href="https://www.linkedin.com/in/dimas-bratakusumah/">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 <a href="https://dimasbratakusumah.vercel.app/">
