@@ -1,18 +1,18 @@
 <div align="center">
 
-# Hi, I'm Dimas Bratakusumah 👋
+<img src="./assets/header-banner.svg" alt="Dimas Bratakusumah - Junior Data Engineer" width="100%" />
 
-### Data Engineering Enthusiast · Informatics Student · Research Analytics Learner
+<br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+reliable+data+pipelines;Turning+raw+data+into+useful+insights;Learning+Data+Engineering+one+project+at+a+time" alt="Typing SVG" />
-
-<br/>
-
-![Python](https://img.shields.io/badge/Python-0D1117?style=for-the-badge\&logo=python\&logoColor=3776AB)
-![SQL](https://img.shields.io/badge/SQL-0D1117?style=for-the-badge\&logo=postgresql\&logoColor=4169E1)
-![Pandas](https://img.shields.io/badge/Pandas-0D1117?style=for-the-badge\&logo=pandas\&logoColor=150458)
-![Git](https://img.shields.io/badge/Git-0D1117?style=for-the-badge\&logo=git\&logoColor=F05032)
-![Linux](https://img.shields.io/badge/Linux-0D1117?style=for-the-badge\&logo=linux\&logoColor=FCC624)
+<a href="https://www.linkedin.com/in/dimas-bratakusumah-1b480936a/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="https://dimasbratakusumah.vercel.app/">
+  <img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+</a>
+<a href="mailto:dimasbratakusumah@gmail.com">
+  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
 
 </div>
 
@@ -20,24 +20,21 @@
 
 ## About Me
 
-I'm an Informatics student from Bandung, Indonesia, currently focusing on **Data Engineering**, **data processing pipelines**, and **research analytics**.
+Informatics graduate (**S.Kom, Cum Laude, GPA 3.66/4.00**) from Institut Teknologi Nasional (ITENAS) Bandung, specializing in **Data Engineering**, **ETL pipeline design**, and **relational Data Warehousing**.
 
-I enjoy working on projects that involve collecting, cleaning, transforming, analyzing, and validating data. My current research explores how scientific publication metadata can be processed into topic-based profiles to support researcher-to-research-group recommendation.
-
-```text
-Current direction:
-Data Engineering · Data Pipelines · Research Analytics · Information Retrieval
-```
+Previously a Research Intern at **BRIN** (National Research and Innovation Agency), where I built automated Python NLP and metadata ingestion pipelines over `11,000+` scholarly records, resulting in an **IEEE IC3INA 2026 Best Paper Award**, a **Scopus Q1** journal co-authorship, and a registered software copyright (**HKI**).
 
 ---
 
-## Current Focus
+## Featured Project
 
-* Designing reproducible data processing workflows
-* Working with structured and unstructured datasets
-* Learning data engineering tools and pipeline architecture
-* Exploring topic modeling and information retrieval for research analytics
-* Improving repository documentation and project reproducibility
+### [Nusantara Retail Data Pipeline & Warehouse](https://github.com/DimasBaskara666/nusantara-retail-data-pipeline)
+> End-to-end **Extended Medallion Data Warehouse** (`etl`, `bronze`, `silver`, `silver_quarantine`, `gold`) built with **Microsoft SQL Server (T-SQL)** and orchestrated via **Python (`pyodbc` + `pytest`)**.
+
+* **Ingestion & Audit Control Plane:** Automated RFC-4180 CSV `BULK INSERT` across 7 multi-source POS/CRM tables (`30,905` raw rows) via updatable Views with centralized execution logging (`etl.pipeline_run`).
+* **Data Quality Quarantine Engine:** Dual-stream Silver Stored Procedures isolate malformed records (`806` rows: invalid 16-digit NIKs, unparseable dates, negative quantities, orphan SKUs) into `silver_quarantine` with standardized error codes rather than silent drops.
+* **Kimball Star Schema & SCD Type 2:** Implemented `dim_customer` with **SCD Type 2** tracking `198` historical relocations (`LEAD()`, `valid_from`, `valid_to`, `is_current`), explicit `Unknown Member (-1)` handling, and a Recursive CTE `dim_date` calendar serving `18,618` sales line items (`Rp 827M` Net Revenue).
+* **Orchestration & Verification:** Executed end-to-end across 19 pipeline steps in **~4 seconds** via Python CLI (`python -m pipeline.runner --layer all`), backed by `6/6` passing `pytest` reconciliation checks.
 
 ---
 
@@ -45,122 +42,41 @@ Data Engineering · Data Pipelines · Research Analytics · Information Retrieva
 
 <table>
   <tr>
-    <td><b>Languages</b></td>
+    <td><b>Languages &amp; Databases</b></td>
     <td>
-      <img src="https://img.shields.io/badge/Python-111827?style=flat-square&logo=python&logoColor=3776AB"/>
-      <img src="https://img.shields.io/badge/SQL-111827?style=flat-square&logo=postgresql&logoColor=4169E1"/>
-      <img src="https://img.shields.io/badge/PHP-111827?style=flat-square&logo=php&logoColor=777BB4"/>
-      <img src="https://img.shields.io/badge/JavaScript-111827?style=flat-square&logo=javascript&logoColor=F7DF1E"/>
+      <img src="https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=3776AB" alt="Python"/>
+      <img src="https://img.shields.io/badge/SQL_Server_(T--SQL)-0D1117?style=flat-square&logo=microsoftsqlserver&logoColor=CC292B" alt="SQL Server"/>
+      <img src="https://img.shields.io/badge/PostgreSQL-0D1117?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL"/>
+      <img src="https://img.shields.io/badge/MySQL-0D1117?style=flat-square&logo=mysql&logoColor=4479A1" alt="MySQL"/>
     </td>
   </tr>
   <tr>
-    <td><b>Data & ML</b></td>
+    <td><b>Data Engineering</b></td>
     <td>
-      <img src="https://img.shields.io/badge/Pandas-111827?style=flat-square&logo=pandas&logoColor=150458"/>
-      <img src="https://img.shields.io/badge/NumPy-111827?style=flat-square&logo=numpy&logoColor=013243"/>
-      <img src="https://img.shields.io/badge/scikit--learn-111827?style=flat-square&logo=scikitlearn&logoColor=F7931E"/>
-      <img src="https://img.shields.io/badge/BERTopic-111827?style=flat-square"/>
+      <img src="https://img.shields.io/badge/Medallion_Architecture-0D1117?style=flat-square" alt="Medallion"/>
+      <img src="https://img.shields.io/badge/Kimball_Star_Schema-0D1117?style=flat-square" alt="Star Schema"/>
+      <img src="https://img.shields.io/badge/SCD_Type_2-0D1117?style=flat-square" alt="SCD Type 2"/>
+      <img src="https://img.shields.io/badge/Pandas-0D1117?style=flat-square&logo=pandas&logoColor=150458" alt="Pandas"/>
+      <img src="https://img.shields.io/badge/pyodbc-0D1117?style=flat-square" alt="pyodbc"/>
+      <img src="https://img.shields.io/badge/pytest-0D1117?style=flat-square&logo=pytest&logoColor=0A9EDC" alt="pytest"/>
     </td>
   </tr>
   <tr>
-    <td><b>Database</b></td>
+    <td><b>Tools &amp; Platforms</b></td>
     <td>
-      <img src="https://img.shields.io/badge/PostgreSQL-111827?style=flat-square&logo=postgresql&logoColor=4169E1"/>
-      <img src="https://img.shields.io/badge/MySQL-111827?style=flat-square&logo=mysql&logoColor=4479A1"/>
-      <img src="https://img.shields.io/badge/SQLite-111827?style=flat-square&logo=sqlite&logoColor=003B57"/>
-    </td>
-  </tr>
-  <tr>
-    <td><b>Tools</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Git-111827?style=flat-square&logo=git&logoColor=F05032"/>
-      <img src="https://img.shields.io/badge/GitHub-111827?style=flat-square&logo=github&logoColor=FFFFFF"/>
-      <img src="https://img.shields.io/badge/Linux-111827?style=flat-square&logo=linux&logoColor=FCC624"/>
-      <img src="https://img.shields.io/badge/VS_Code-111827?style=flat-square&logo=visualstudiocode&logoColor=007ACC"/>
+      <img src="https://img.shields.io/badge/SSMS-0D1117?style=flat-square" alt="SSMS"/>
+      <img src="https://img.shields.io/badge/Git-0D1117?style=flat-square&logo=git&logoColor=F05032" alt="Git"/>
+      <img src="https://img.shields.io/badge/GitHub-0D1117?style=flat-square&logo=github&logoColor=FFFFFF" alt="GitHub"/>
+      <img src="https://img.shields.io/badge/Linux_CLI-0D1117?style=flat-square&logo=linux&logoColor=FCC624" alt="Linux"/>
+      <img src="https://img.shields.io/badge/VS_Code-0D1117?style=flat-square&logo=visualstudiocode&logoColor=007ACC" alt="VS Code"/>
     </td>
   </tr>
 </table>
 
 ---
 
-## Featured Research
+## Highlights &amp; Publications
 
-### Researcher-to-Research-Group Recommendation Simulation
-
-An undergraduate thesis research project that builds a recommendation workflow using scientific publication metadata.
-
-**Main idea:**
-Transform publication titles and abstracts into topic-based researcher profiles, then compare them with research group profiles using similarity and divergence metrics.
-
-**Methods used:**
-
-* LDA
-* BERTopic
-* Cosine Similarity
-* Jensen-Shannon Divergence
-* Precision@k, Recall@k, F1@k, MRR, NDCG@k
-
-**Data sources:**
-
-* CSRankings
-* DBLP
-* Semantic Scholar
-
----
-
-## Data Engineering Learning Path
-
-```mermaid
-flowchart LR
-    A[Raw Data] --> B[Cleaning]
-    B --> C[Transformation]
-    C --> D[Feature / Topic Representation]
-    D --> E[Evaluation]
-    E --> F[Insight & Documentation]
-```
-
-Currently improving my skills in:
-
-* Data ingestion
-* Data cleaning and validation
-* ETL pipeline design
-* SQL and database modeling
-* Research data processing
-* Reproducible experiment workflows
-
----
-
-## GitHub Stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=DimasBaskara666&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DimasBaskara666&layout=compact&theme=github_dark&hide_border=true" />
-
-</div>
-
----
-
-## Connect
-
-<div align="center">
-
-<a href="mailto:dimasbratakusumah@gmail.com">
-  <img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335" />
-</a>
-<a href="https://github.com/DimasBaskara666">
-  <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=FFFFFF" />
-</a>
-<a href="https://www.instagram.com/dimasbaskara18">
-  <img src="https://img.shields.io/badge/Instagram-0D1117?style=for-the-badge&logo=instagram&logoColor=E4405F" />
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-> Building reliable data-driven systems, one pipeline at a time.
-
-</div>
+* **Best Paper Award, IEEE IC3INA 2026 (First Author):** Benchmarked topic modeling pipelines across `11,111` publications and `3,257` researchers, achieving `0.736 NDCG@5` and `0.809 MRR`.
+* **Scopus Q1 International Journal, Library Hi Tech (Co-Author):** Published *"Collab Identifier"* covering automated Scopus metadata extraction and BERTopic thematic clustering developed during the BRIN internship.
+* **Registered Software Copyright (HKI, No. EC002025156074):** Official DJKI Kemenkumham RI registration for the *Collab Identifier* desktop application built with Python and PyQt6.
